@@ -2,8 +2,10 @@ To fully develop this fork , you need to make some change to the .git/config fil
 
 Open that file and change related submodules with following:
 
+```
 [submodule "sql"]
 	url = https://github.com/azerothcore/database-classic
 [submodule "src/modules/SD3"]
 	url = https://github.com/azerothcore/ScriptDev3.git
+```
  
